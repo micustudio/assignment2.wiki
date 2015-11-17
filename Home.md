@@ -16,3 +16,7 @@ Chromium OS is an operating system for the Web. Chromium OS is a considered as a
 The company who sponsors the project is Google.
 
 In November 19, 2009, it was Google's decision to release it as an open-sourced project. It was released to partners, open-source community and developers. Being open-source, the code base is free thus it is easily accessible and open for contribution by any user.
+
+
+
+There are a multitude of ways to get involved in the Chromium OS project. First is to check out the [Chromium OS Dev Group](https://groups.google.com/a/chromium.org/forum/#!forum/chromium-os-dev) to find out what people are talking about in Chromium OS. Second, one can also enter an IRC channel called #chromium-os to find where Chromium OS developers hang-out at. Last but not least, one can check out the [known issues and bug fixes](https://code.google.com/p/chromium/issues/list) to get started right away into developing and/or contributing to Chromium OS.
